@@ -1,0 +1,21 @@
+{
+  "name": "com.bantarus.rive-asset-inspector",
+  "version": "1.0.0",
+  "displayName": "Rive Asset Inspector",
+  "description": "Editor tool for exploring the internal structure of Rive (.riv) files — artboards, state machines, ViewModel properties, enums, and instances. Supports JSON export for CI and documentation workflows.",
+  "unity": "6000.0",
+  "keywords": [
+    "rive",
+    "animation",
+    "inspector",
+    "editor",
+    "riv",
+    "viewmodel",
+    "state-machine"
+  ],
+  "author": {
+    "name": "Bantarus",
+    "url": "https://github.com/Bantarus"
+  },
+  "dependencies": {}
+}
